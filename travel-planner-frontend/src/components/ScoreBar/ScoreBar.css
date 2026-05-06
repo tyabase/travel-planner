@@ -1,0 +1,70 @@
+.score-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.score-bar-track {
+  flex: 1;
+  height: 8px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.score-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.6s ease;
+  position: relative;
+}
+
+.score-bar-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(180deg, rgba(255,255,255,0.3) 0%, transparent 100%);
+  border-radius: 4px 4px 0 0;
+}
+
+.score-bar-value {
+  font-size: 14px;
+  font-weight: 700;
+  min-width: 36px;
+  text-align: right;
+}
+
+.score-bar-label {
+  font-size: 12px;
+  color: #999;
+  min-width: 30px;
+}
+
+/* 颜色主题 */
+.score-bar-fill.color-red {
+  background: linear-gradient(90deg, #ff4d4f, #ff7875);
+}
+
+.score-bar-fill.color-orange {
+  background: linear-gradient(90deg, #fa8c16, #ffa940);
+}
+
+.score-bar-fill.color-yellow {
+  background: linear-gradient(90deg, #fadb14, #ffec3d);
+}
+
+.score-bar-fill.color-green {
+  background: linear-gradient(90deg, #52c41a, #73d13d);
+}
+
+.score-bar-fill.color-blue {
+  background: linear-gradient(90deg, #1890ff, #40a9ff);
+}
+
+.score-bar-fill.color-purple {
+  background: linear-gradient(90deg, #722ed1, #9254de);
+}

@@ -1,0 +1,221 @@
+.city-select-page {
+  min-height: 100vh;
+  background: #f7f8fc;
+}
+
+.city-select-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px;
+  text-align: center;
+  color: #fff;
+}
+
+.city-select-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.city-select-header p {
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.city-select-content {
+  max-width: 900px;
+  margin: -30px auto 40px;
+  padding: 0 24px;
+  position: relative;
+  z-index: 1;
+}
+
+/* 搜索区域 */
+.city-search-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+.city-search-card .ant-input-search {
+  max-width: 500px;
+  margin: 0 auto;
+  display: block;
+}
+
+.city-search-card .ant-input-search .ant-input {
+  height: 48px;
+  border-radius: 24px;
+  font-size: 15px;
+  padding-left: 20px;
+}
+
+.city-search-card .ant-input-search .ant-input-search-button {
+  height: 48px;
+  border-radius: 0 24px 24px 0;
+  width: 56px;
+}
+
+/* 搜索结果 */
+.city-search-results {
+  margin-top: 16px;
+}
+
+.city-result-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.city-result-item:hover {
+  background: #f0f5ff;
+}
+
+.city-result-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #e6f7ff, #bae7ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1890ff;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.city-result-info {
+  flex: 1;
+}
+
+.city-result-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.city-result-desc {
+  font-size: 12px;
+  color: #999;
+  margin-top: 2px;
+}
+
+.city-result-arrow {
+  color: #ccc;
+  font-size: 14px;
+}
+
+/* 热门城市 */
+.city-section {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+
+.city-section-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.city-section-subtitle {
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 20px;
+}
+
+.city-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.city-card {
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid #f0f0f0;
+  background: #fff;
+}
+
+.city-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+  border-color: #1890ff;
+}
+
+.city-card-image {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  display: block;
+  background: linear-gradient(135deg, #e6f7ff 0%, #d6e4ff 100%);
+}
+
+.city-card-image-placeholder {
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e6f7ff 0%, #d6e4ff 100%);
+  color: #1890ff;
+  font-size: 28px;
+}
+
+.city-card-info {
+  padding: 12px;
+}
+
+.city-card-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.city-card-tags {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.city-card-tag {
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 8px;
+  background: #f5f5f5;
+  color: #666;
+}
+
+/* 空状态 */
+.city-empty {
+  text-align: center;
+  padding: 40px 0;
+  color: #999;
+}
+
+.city-empty .anticon {
+  font-size: 48px;
+  color: #d9d9d9;
+  margin-bottom: 12px;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .city-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

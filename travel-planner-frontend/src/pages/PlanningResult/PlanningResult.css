@@ -1,0 +1,249 @@
+.planning-result-page {
+  min-height: 100vh;
+  background: #f7f8fc;
+}
+
+.planning-result-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 24px 40px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.planning-result-header h1 {
+  font-size: 22px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.planning-result-header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.planning-result-content {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 24px;
+}
+
+/* 主体布局 */
+.planning-result-layout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 24px;
+}
+
+/* 地图区域 */
+.planning-result-map {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.planning-result-map-header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.planning-result-map-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.planning-result-map-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* 景点列表 */
+.planning-result-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.planning-result-list {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.planning-result-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.planning-result-list-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.planning-result-list-count {
+  font-size: 13px;
+  color: #999;
+}
+
+.attraction-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.attraction-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.attraction-list::-webkit-scrollbar-thumb {
+  background: #d9d9d9;
+  border-radius: 2px;
+}
+
+.attraction-list-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.attraction-list-item:hover {
+  background: #f0f5ff;
+  border-color: #d6e4ff;
+}
+
+.attraction-list-item.active {
+  background: #e6f7ff;
+  border-color: #91d5ff;
+}
+
+.attraction-list-index {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1890ff, #40a9ff);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.attraction-list-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.attraction-list-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.attraction-list-meta {
+  font-size: 12px;
+  color: #999;
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.attraction-list-score {
+  font-size: 13px;
+  font-weight: 600;
+  color: #faad14;
+}
+
+/* 行程概览 */
+.planning-result-overview {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.overview-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.overview-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.overview-stat {
+  padding: 12px;
+  border-radius: 10px;
+  background: #fafafa;
+  text-align: center;
+}
+
+.overview-stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1890ff;
+}
+
+.overview-stat-label {
+  font-size: 12px;
+  color: #999;
+  margin-top: 4px;
+}
+
+/* 操作按钮区域 */
+.planning-result-actions {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.planning-result-actions .ant-btn {
+  height: 42px;
+  border-radius: 21px;
+  font-weight: 500;
+}
+
+/* 响应式 */
+@media (max-width: 968px) {
+  .planning-result-layout {
+    grid-template-columns: 1fr;
+  }
+}
